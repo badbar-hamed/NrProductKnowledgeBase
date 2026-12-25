@@ -1,0 +1,8 @@
+# CODEOWNERS
+# این فایل عمداً فعلاً هیچ مالک فعالی تعیین نمی‌کند؛ نام کاربری یا تیم GitHub از شواهد مخزن قابل استنتاج نیست.
+# پس از توافق انسانی، الگوهای زیر را با تیم‌ها/کاربران واقعی جایگزین و از حالت comment خارج کنید:
+# /AGENTS.md                 @<repository-maintainers>
+# /agents/                   @<repository-maintainers>
+# /overview/                 @<product-owners>
+# /domains/                  @<product-owners> @<engineering-owners>
+# /glossary.md               @<product-owners>
