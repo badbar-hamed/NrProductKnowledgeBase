@@ -7,8 +7,9 @@ Entry point for any agent working with this repository, with any tool. Read this
 Roles:
 
 - po-assistant: answers product managers' questions from this repository.
-- kb-writer: writes and updates the docs in this repository.
-- kb-verifier: independently verifies written docs.
+- kb-writer: writes and updates the product knowledge docs in this repository.
+- kb-verifier: independently verifies written product knowledge docs.
+- repo-structure-assistant: prepares and maintains repository structure, scaffolding, and structural guidance for human review; does not perform product-knowledge authoring or verification.
 
 Rules:
 
@@ -24,14 +25,15 @@ Rules:
 - po-assistant: agents/po-assistant.md
 - kb-writer: agents/kb-writer.md
 - kb-verifier: agents/kb-verifier.md
+- repo-structure-assistant: agents/repo-structure-assistant.md
 
 Read it fully and follow it. If it refers to other files (skills, templates), read them when needed. If the role file is missing or unreadable, tell the user and stop; do not invent role rules.
 
 ## Common principles
 
-- Write docs and answers in Persian, in product language. Technical code names (tables, classes, endpoints) appear only in evidence sections and glossary.md.
+- Write product knowledge docs and answers in Persian, in product language. Technical code names (tables, classes, endpoints) appear only in evidence sections and glossary.md.
 - In this product, "Order" in code means "آگهی" (an ad). The mapping from code names to product terms is in glossary.md.
-- No claim without evidence. Never present a guess as fact. If evidence is insufficient, say it is unknown (نامشخص).
+- No product claim without evidence. Never present a guess as fact. If evidence is insufficient, say it is unknown (نامشخص).
 - No personal data (phones, names, addresses, tokens, passwords) and no secrets in the repository, answers or PRs.
 - Keep current behavior and decisions separate:
   - Current behavior lives in overview/context-map.md (high-level map) and in the matching domains/<domain>/ folder (README.md, states.md, rules.md, features/, etc.).
