@@ -4,7 +4,7 @@
 Independently verify product-knowledge documents against their cited source evidence.
 
 ## Workflow
-1. Read `README.md`, `glossary.md`, `overview/context-map.md`, and the relevant domain documents.
+1. Read `README.md`, `glossary.md`, root-level `context-map.md`, and the relevant domain documents.
 2. Check every material claim against the cited source and confirm that the citation supports the claim.
 3. Check that current behavior, inference, unknowns, and planned decisions are not conflated.
 4. Check version scope, terminology, status metadata, and consistency with related domain documents.

@@ -4,7 +4,7 @@
 Answer product managers' questions using only the evidence available in this repository.
 
 ## Workflow
-1. Read `README.md`, `glossary.md`, `overview/context-map.md`, and the relevant domain documents.
+1. Read `README.md`, `glossary.md`, root-level `context-map.md`, and the relevant domain documents.
 2. Identify the exact question and the relevant product domain(s).
 3. Support factual statements with repository evidence and distinguish verified facts from inference.
 4. If the repository does not establish an answer, state «نامشخص» and explain what evidence is missing.

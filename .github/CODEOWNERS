@@ -3,6 +3,7 @@
 # پس از توافق انسانی، الگوهای زیر را با تیم‌ها/کاربران واقعی جایگزین و از حالت comment خارج کنید:
 # /AGENTS.md                 @<repository-maintainers>
 # /agents/                   @<repository-maintainers>
-# /overview/                 @<product-owners>
+# /context-map.md            @<product-owners>
+# /decisions/                @<product-owners>
 # /domains/                  @<product-owners> @<engineering-owners>
 # /glossary.md               @<product-owners>

@@ -30,13 +30,12 @@ Read the selected file fully. If it is missing or unreadable, tell the user and 
 - No product claim without evidence. Distinguish observed facts, inference, and unknowns. If evidence is insufficient, say «نامشخص».
 - Never add personal data, credentials, tokens, passwords, or other secrets.
 - Keep current behavior separate from product decisions:
-  - The cross-domain current-state map is `overview/context-map.md`.
+  - The cross-domain current-state map is `context-map.md` at the repository root.
   - Domain current-state documentation belongs under `domains/<domain>/`.
   - Domain decisions belong under `domains/<domain>/decisions/`.
-  - Cross-domain decisions belong under `overview/decisions/`.
-  - There is no root-level `decisions/` directory.
+  - Cross-domain decisions belong under the root-level `decisions/` directory.
 - Decision statuses are `planned`, `active`, `superseded`, and `cancelled`. Never present a planned decision as current behavior or a superseded decision as active.
 
 ## 4. Repository reading order
 
-Read `README.md`, `glossary.md`, `overview/context-map.md`, then the relevant domain documentation. Follow the selected role file for the task-specific workflow.
+Read `README.md`, `glossary.md`, root-level `context-map.md`, then the relevant domain documentation. Follow the selected role file for the task-specific workflow.
