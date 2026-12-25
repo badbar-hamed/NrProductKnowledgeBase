@@ -31,6 +31,11 @@ domains/<domain>/            رفتار فعلی و تصمیم‌های یک د�
   features/                  مستند هر قابلیت (در صورت وجود محتوا)
   decisions/                 تصمیم‌های مختص همان دامنه
 meta/                        قالب‌ها و راهنمای فرایند مستندسازی
+  templates/
+    README.md                راهنمای انتخاب و استفاده از قالب‌ها
+    domain-readme.md         قالب معرفی دامنه
+    feature.md               قالب مستند قابلیت
+    decision.md              قالب ثبت تصمیم
 .github/
   CODEOWNERS                 مالکیت بازبینی فایل‌ها (پس از تعیین تیم‌ها)
 ```
@@ -39,24 +44,24 @@ meta/                        قالب‌ها و راهنمای فرایند مس
 
 ## دامنه‌ها
 
-| دامنه | پوشه | پیشوند شناسه |
-|---|---|---|
-| هویت و حساب کاربر | `domains/identity` | IDN |
-| پروفایل و احراز کسب‌وکار | `domains/profile-verification` | PRF |
-| چرخه عمر آگهی | `domains/listings` | LST |
-| دسته‌بندی، ویژگی و مکان | `domains/catalog-location` | CAT |
-| بررسی و کنترل کیفیت | `domains/review-qc` | QCR |
-| جستجو و کشف | `domains/search-discovery` | SRC |
-| دامنه، سئو و صفحات عمومی | `domains/seo-public-pages` | SEO |
-| پایش رتبه و کلیدواژه | `domains/rank-monitoring` | RNK |
-| محصولات پولی و ارتقای آگهی | `domains/paid-products` | PPD |
-| پرداخت و صورتحساب | `domains/payments` | PAY |
-| فروش و مدیریت کارشناسان | `domains/sales-experts` | SLS |
-| پیام‌رسانی و اعلان | `domains/messaging` | MSG |
-| تبلیغات نمایشی | `domains/display-ads` | ADS |
-| تحلیل و گزارش | `domains/analytics` | ANL |
-| دسترسی کارکنان | `domains/staff-access` | ACC |
-| قابلیت‌های هوشمند | `domains/ai-features` | AIF |
+| دامنه | پوشه |
+|---|---|
+| هویت و حساب کاربر | `domains/identity` |
+| پروفایل و احراز کسب‌وکار | `domains/profile-verification` |
+| چرخه عمر آگهی | `domains/listings` |
+| دسته‌بندی، ویژگی و مکان | `domains/catalog-location` |
+| بررسی و کنترل کیفیت | `domains/review-qc` |
+| جستجو و کشف | `domains/search-discovery` |
+| دامنه، سئو و صفحات عمومی | `domains/seo-public-pages` |
+| پایش رتبه و کلیدواژه | `domains/rank-monitoring` |
+| محصولات پولی و ارتقای آگهی | `domains/paid-products` |
+| پرداخت و صورتحساب | `domains/payments` |
+| فروش و مدیریت کارشناسان | `domains/sales-experts` |
+| پیام‌رسانی و اعلان | `domains/messaging` |
+| تبلیغات نمایشی | `domains/display-ads` |
+| تحلیل و گزارش | `domains/analytics` |
+| دسترسی کارکنان | `domains/staff-access` |
+| قابلیت‌های هوشمند | `domains/ai-features` |
 
 ## وضعیت اسناد و تصمیم‌ها
 
